@@ -17,7 +17,7 @@ A demo of the Kyklos customer page for the 9 Dec pitch. Scan a garment's QR code
 | `qr/` | One QR image per garment (made by the script) |
 | `photos/` | Optional product photos |
 | `tools/make_qr.py` | Makes the QR images and the print sheet |
-| `assets/` | Styles, fonts, scripts, icon |
+| `style.css`, `kyklos.js`, `passport.js`, `fonts/` | Styles, scripts and fonts |
 
 ## Edit a garment
 
