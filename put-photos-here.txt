@@ -1,1 +1,0 @@
-Put product photos here (JPG, under 500 KB) and set "photo": "photos/your-file.jpg" in garments.json.
