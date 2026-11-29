@@ -1,0 +1,140 @@
+{
+  "siteUrl": "https://jrbean6.github.io/kyklos-passport-demo",
+  "garments": [
+    {
+      "id": "KYK-F00A99",
+      "name": "Linen shirt",
+      "brand": "Atelier Nefeli",
+      "colour": "Sky blue",
+      "size": "M",
+      "photo": "",
+      "currentLife": 1,
+      "origin": {
+        "country": "Portugal",
+        "city": "Guimarães",
+        "factory": "Tecelagem Douro",
+        "verifiedMaker": true,
+        "makerSince": "2026"
+      },
+      "fibres": [
+        { "fibre": "Linen (European flax)", "percent": 100 }
+      ],
+      "recycledPercent": 0,
+      "organicPercent": 100,
+      "care": [
+        "Wash at 30°C, gentle cycle",
+        "Line dry in the shade",
+        "Iron while slightly damp"
+      ],
+      "repair": [
+        "Free button and seam repairs for the first owner",
+        "Partner tailor: Rafte Atelier, Athens (demo)"
+      ],
+      "endOfLife": [
+        "Trade it in at a partner store for store credit",
+        "Recycle as linen fibre: drop off at any Atelier Nefeli store",
+        "Recycling stream: cellulose fibres (stream B)"
+      ],
+      "authenticity": {
+        "method": "QR",
+        "serial": "NEF-2026-004512",
+        "checkedOn": "2026-12-09"
+      },
+      "claims": [
+        { "text": "100% European linen", "type": "certified", "document": "Masters of Linen certificate ML-2026-118 (demo)" },
+        { "text": "Organic flax", "type": "certified", "document": "GOTS scope certificate CU-1029384 (demo)" },
+        { "text": "Woven and sewn in Guimarães, Portugal", "type": "declared", "document": "Factory declaration, Tecelagem Douro, Mar 2026 (demo)" },
+        { "text": "Dyed without azo dyes", "type": "certified", "document": "OEKO-TEX Standard 100 test report 26.0.4471 (demo)" }
+      ],
+      "durability": [
+        { "label": "Washes tested", "value": "50", "unit": "cycles" },
+        { "label": "Colour fastness", "value": "4/5", "unit": "grade" },
+        { "label": "Expected wear", "value": "8+", "unit": "years" }
+      ],
+      "footprint": [
+        { "label": "Carbon", "value": "4.1", "unit": "kg CO₂e" },
+        { "label": "Water", "value": "320", "unit": "litres" },
+        { "label": "Transport", "value": "2,900", "unit": "km to store" }
+      ],
+      "documents": [
+        { "name": "EU Digital Product Passport record (demo)", "url": "#" },
+        { "name": "Masters of Linen certificate (demo)", "url": "#" },
+        { "name": "GOTS scope certificate (demo)", "url": "#" },
+        { "name": "OEKO-TEX test report (demo)", "url": "#" },
+        { "name": "Factory declaration, Tecelagem Douro (demo)", "url": "#" }
+      ],
+      "lifeStamps": [
+        { "life": 1, "event": "Bought new", "place": "Atelier Nefeli, Kolonaki, Athens", "date": "2026-10-14" }
+      ]
+    },
+    {
+      "id": "KYK-04ADC2",
+      "name": "Wool overcoat",
+      "brand": "Atelier Nefeli",
+      "colour": "Bordeaux",
+      "size": "S",
+      "photo": "",
+      "currentLife": 2,
+      "origin": {
+        "country": "Italy",
+        "city": "Biella",
+        "factory": "Lanificio Serra Alta",
+        "verifiedMaker": true,
+        "makerSince": "2026"
+      },
+      "fibres": [
+        { "fibre": "Wool", "percent": 70 },
+        { "fibre": "Recycled wool", "percent": 25 },
+        { "fibre": "Polyamide", "percent": 5 }
+      ],
+      "recycledPercent": 25,
+      "organicPercent": 0,
+      "care": [
+        "Dry clean only",
+        "Brush after wearing, hang on a wide hanger",
+        "Store with cedar, away from moths"
+      ],
+      "repair": [
+        "Lining and button repairs by Atelier Nefeli, free for 2 years",
+        "Moth-hole reweaving at partner tailors (demo)"
+      ],
+      "endOfLife": [
+        "Trade it in at a partner store for store credit",
+        "Recycle into new wool yarn through the maker in Biella",
+        "Recycling stream: wool blends (stream C)"
+      ],
+      "authenticity": {
+        "method": "NFC",
+        "serial": "NEF-2025-001187",
+        "checkedOn": "2026-12-09"
+      },
+      "claims": [
+        { "text": "25% recycled wool", "type": "certified", "document": "Global Recycled Standard certificate GRS-55120 (demo)" },
+        { "text": "Mulesing-free wool", "type": "certified", "document": "Responsible Wool Standard certificate RWS-20931 (demo)" },
+        { "text": "Spun, woven and tailored in Biella, Italy", "type": "declared", "document": "Factory declaration, Lanificio Serra Alta, Sep 2025 (demo)" },
+        { "text": "Lining made from leftover fabric", "type": "declared", "document": "Supplier invoice INV-8821 (demo)" }
+      ],
+      "durability": [
+        { "label": "Abrasion tested", "value": "40,000", "unit": "rubs" },
+        { "label": "Pilling", "value": "4/5", "unit": "grade" },
+        { "label": "Expected wear", "value": "15+", "unit": "years" }
+      ],
+      "footprint": [
+        { "label": "Carbon", "value": "28", "unit": "kg CO₂e" },
+        { "label": "Water", "value": "1,150", "unit": "litres" },
+        { "label": "Transport", "value": "1,600", "unit": "km to store" }
+      ],
+      "documents": [
+        { "name": "EU Digital Product Passport record (demo)", "url": "#" },
+        { "name": "Global Recycled Standard certificate (demo)", "url": "#" },
+        { "name": "Responsible Wool Standard certificate (demo)", "url": "#" },
+        { "name": "Factory declaration, Lanificio Serra Alta (demo)", "url": "#" },
+        { "name": "Secure NFC tag registration (demo)", "url": "#" }
+      ],
+      "lifeStamps": [
+        { "life": 1, "event": "Bought new", "place": "Atelier Nefeli, Kolonaki, Athens", "date": "2025-11-02" },
+        { "life": 2, "event": "Traded in and bought again", "place": "Partner store, Thessaloniki (demo)", "date": "2026-11-20" }
+      ]
+    }
+  ]
+}
