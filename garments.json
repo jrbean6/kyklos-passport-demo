@@ -3,6 +3,78 @@
   "garments": [
     {
       "id": "KYK-F00A99",
+      "name": "Generation Blazer",
+      "brand": "Aritzia",
+      "colour": "Rich Mocha Brown",
+      "size": "6",
+      "photo": "",
+      "currentLife": 1,
+      "origin": {
+        "country": "Portugal (demo)",
+        "city": "Porto",
+        "factory": "Partner tailoring factory (demo)",
+        "verifiedMaker": true,
+        "makerSince": "demo"
+      },
+      "fibres": [
+        { "fibre": "Shell: polyester (Crepette™ Japanese crepe)", "percent": 100 },
+        { "fibre": "Lining: cupro", "percent": 100 }
+      ],
+      "recycledPercent": 0,
+      "organicPercent": 0,
+      "care": [
+        "Dry clean only",
+        "Hang on a shaped hanger to keep the shoulders",
+        "Steam out creases rather than ironing; the crepe rarely wrinkles"
+      ],
+      "repair": [
+        "Button, seam and lining repairs at partner tailors (demo)",
+        "Replacement shoulder pads on request (demo)"
+      ],
+      "endOfLife": [
+        "Trade it in at a partner store for store credit (demo)",
+        "Resell it with its passport so the next owner sees its history",
+        "Recycling stream: polyester (stream D, demo)"
+      ],
+      "authenticity": {
+        "method": "QR",
+        "serial": "DEMO-116425-0006",
+        "checkedOn": "2026-12-09"
+      },
+      "claims": [
+        { "text": "Fabric woven in Japan", "type": "declared", "document": "Aritzia product page, style #116425 (\"Origin: Fabric from Japan\")" },
+        { "text": "Shell 100% polyester, lining 100% cupro", "type": "declared", "document": "Aritzia product page and care label, style #116425" },
+        { "text": "Tested for harmful substances", "type": "certified", "document": "OEKO-TEX Standard 100 test report (demo)" },
+        { "text": "Sewn in a socially audited factory", "type": "certified", "document": "Social audit report (demo)" }
+      ],
+      "durability": [
+        { "label": "tested (demo)", "value": "30,000", "unit": "rubs" },
+        { "label": "grade (demo)", "value": "4/5", "unit": "pilling" },
+        { "label": "wear (demo)", "value": "10+", "unit": "years" }
+      ],
+      "footprint": [
+        { "label": "Carbon", "value": "14", "unit": "kg CO₂e" },
+        { "label": "Water", "value": "95", "unit": "litres" },
+        { "label": "Transport", "value": "9,000", "unit": "km to store" }
+      ],
+      "documents": [
+        { "name": "EU Digital Product Passport record (demo)", "url": "#" },
+        { "name": "Care label, style #116425", "url": "#" },
+        { "name": "OEKO-TEX Standard 100 test report (demo)", "url": "#" },
+        { "name": "Social audit report (demo)", "url": "#" },
+        { "name": "Factory declaration (demo)", "url": "#" }
+      ],
+      "lifeStamps": [
+        { "life": 1, "event": "Bought new", "place": "Aritzia, online order", "date": "2026-08-12" }
+      ]
+    }
+  ]
+}
+{
+  "siteUrl": "https://jrbean6.github.io/kyklos-passport-demo",
+  "garments": [
+    {
+      "id": "KYK-F00A99",
       "name": "Linen shirt",
       "brand": "Atelier Nefeli",
       "colour": "Sky blue",
